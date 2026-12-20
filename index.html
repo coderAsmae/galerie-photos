@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galerie de photos interactive et accessible.">
+  <title>Galerie de photos interactive</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="addTabindex()">
+  <header>
+    <h1>Galerie de photos interactive</h1>
+    <p>Survolez une miniature ou naviguez avec la touche Tab.</p>
+  </header>
+  <main>
+    <div id="image" class="display" aria-live="polite">Hover over an image below to display here.</div>
+    <section class="gallery" aria-label="Miniatures de la galerie">
+      <img class="preview" src="images/photo1.jpg" alt="Montagne enneigée aux nuages roses au-dessus d&#39;une rivière et d&#39;une forêt"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/photo2.jpg" alt="Coucher de soleil orangé sur la mer et la plage"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/photo3.jpg" alt="Sentier éclairé par le soleil dans une forêt verte"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/photo4.jpg" alt="Dunes de sable orange avec des traces de pas sous un ciel bleu"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/photo5.jpg" alt="Arbre aux feuilles orangées dans un lac calme devant des montagnes"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="images/photo6.jpg" alt="Gratte-ciel illuminés en bleu la nuit au bord de l&#39;eau"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+    </section>
+  </main>
+  <footer><p>Projet JavaScript – EMSI Casablanca</p></footer>
+</body>
+</html>

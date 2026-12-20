@@ -1,0 +1,16 @@
+:root{--bleu:#1a365d;--accent:#c05621;--fond:#f7fafc;--texte:#1a202c}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--fond);color:var(--texte);text-align:center;line-height:1.5}
+header{background:var(--bleu);color:#fff;padding:1.2rem 1rem}
+header h1{margin:0 0 .3rem;font-size:1.8rem}
+header p{margin:0}
+.display{width:90%;max-width:720px;height:400px;margin:1.5rem auto;border:4px solid var(--bleu);border-radius:12px;
+  background:#e2e8f0 center/cover no-repeat;display:flex;align-items:flex-end;justify-content:center;
+  padding:1rem;font-size:1.15rem;font-weight:700;color:#fff;
+  box-shadow:0 6px 18px rgba(0,0,0,.2);transition:background-image .2s}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;max-width:900px;margin:0 auto;padding:1rem}
+.preview{width:100%;height:110px;object-fit:cover;border-radius:8px;border:3px solid transparent;cursor:pointer;transition:transform .15s}
+.preview:hover,.preview:focus{transform:scale(1.06);border-color:var(--accent);outline:3px solid var(--accent);outline-offset:2px}
+footer{background:var(--bleu);color:#fff;padding:.8rem;margin-top:2rem}
+footer p{margin:0}
+@media (max-width:600px){.display{height:260px}}
